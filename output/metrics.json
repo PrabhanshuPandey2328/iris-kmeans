@@ -1,0 +1,97 @@
+{
+  "n_samples": 150,
+  "n_features": 4,
+  "features": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "inertias": [
+    222.36,
+    139.82,
+    114.3,
+    90.81,
+    80.0,
+    71.01,
+    62.92
+  ],
+  "silhouettes": [
+    0.582,
+    0.46,
+    0.385,
+    0.346,
+    0.327,
+    0.329,
+    0.345
+  ],
+  "k_best_silhouette": 2,
+  "final_k": 3,
+  "scratch_inertia": 139.82,
+  "sklearn_inertia": 139.82,
+  "iterations": 4,
+  "silhouette_k3": 0.46,
+  "ari": 0.62,
+  "purity": 0.833,
+  "crosstab": {
+    "0": {
+      "setosa": 0,
+      "versicolor": 11,
+      "virginica": 36
+    },
+    "1": {
+      "setosa": 0,
+      "versicolor": 39,
+      "virginica": 14
+    },
+    "2": {
+      "setosa": 50,
+      "versicolor": 0,
+      "virginica": 0
+    }
+  },
+  "cluster_species": {
+    "0": "virginica",
+    "1": "versicolor",
+    "2": "setosa"
+  },
+  "profile": [
+    {
+      "cluster": 0,
+      "sepal length (cm)": 6.78,
+      "sepal width (cm)": 3.1,
+      "petal length (cm)": 5.51,
+      "petal width (cm)": 1.97,
+      "size": 47
+    },
+    {
+      "cluster": 1,
+      "sepal length (cm)": 5.8,
+      "sepal width (cm)": 2.67,
+      "petal length (cm)": 4.37,
+      "petal width (cm)": 1.41,
+      "size": 53
+    },
+    {
+      "cluster": 2,
+      "sepal length (cm)": 5.01,
+      "sepal width (cm)": 3.43,
+      "petal length (cm)": 1.46,
+      "petal width (cm)": 0.25,
+      "size": 50
+    }
+  ],
+  "pca_var": [
+    0.73,
+    0.229
+  ]
+}
